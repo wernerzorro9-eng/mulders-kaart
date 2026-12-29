@@ -1,6 +1,6 @@
 // Netwerk eerste (altyd die nuutste weergawe), kas as daar geen sein is nie.
-const C = 'mulders-v2';
-const F = ['./', 'index.html', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png'];
+const C = 'mulders-v3';
+const F = ['./', 'index.html', 'manifest.json', 'icons/icon-192-v2.png', 'icons/icon-512-v2.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(F.map(u => new Request(u, { cache: 'reload' })))));
   self.skipWaiting();
